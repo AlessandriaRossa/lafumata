@@ -1,17 +1,14 @@
 +++
-date = '2026-04-14T20:22:43+02:00'
 draft = false
 title = "Attack on Iran: a New Chapter of the American Warpolitik"
 tags = ['translation', 'quinterna', 'teleriunione', 'march 2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/marzo-2026/974-attacco-all-iran-un-nuovo-capitolo-della-politiguerra-americana"
 original_title = "Attacco all'Iran: un nuovo capitolo della 'politiguerra americana'"
 original_date = "March 3, 2026"
-featured = true
-featureorder = 2
 +++
 Tuesday’s online meeting began with analysis of the modalities and consequences of the attack conducted by the USA and Israel against Iran.
 
-As was written in the last report, the war is the USA's attempt to preserve, by any means necessary, the supremacy of its currency. Venezuela, just like Iran, used to export oil and raw materials that, for example, [China](www.reuters.com/business/energy/chinas-heavy-reliance-iranian-oil-imports-2026-01-13/) was paid for in yuan or through bilateral agreements aimed at the construction of infrastructure.
+As was written in the last report, the war is the USA's attempt to preserve, by any means necessary, the supremacy of its currency. Venezuela, just like Iran, used to export oil and raw materials that, for example, [China](https://www.reuters.com/business/energy/chinas-heavy-reliance-iranian-oil-imports-2026-01-13/) was paid for in yuan or through bilateral agreements aimed at the construction of infrastructure.
 
 By now the United States is “playing with uncovered cards”, while the ideological appeals to international law have disappeared. With 13 million barrels per day, it is one of the major producers of oil, followed by Saudi Arabia, which produces 10 million; Iran’s production, on the other hand, is about 3.5 million. Therefore, the USA’s goal is not to obtain oil, but rather to exclude everybody else from the control of the flows of value, forcing the rest of the world (China, India, etc.) to use the dollar (“[Teoria e prassi della nuova politiguerra americana](https://www.quinterna.org/pubblicazioni/rivista/11/invasione_iraq.htm)” [^2]). Marx writes: *“All ground-rent is surplus-value, the product of surplus-labour”* (*Capital*, Volume III, chapter XXXVII); thus, when we talk about [oil](https://www.quinterna.org/pubblicazioni/rivista/31/energia_e_materie_prime.htm), we refer to the control of surplus value on a global scale.
 
