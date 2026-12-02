@@ -46,7 +46,7 @@ title = 'La Fumata'
   tag = "tags"
   category = "categories"
 [params]
-  email = 'lafumata@tutamail.com'
+  email = 'contact@lafumata.com'
 [outputs]
   home = ["HTML"]
   page = ["HTML"]
