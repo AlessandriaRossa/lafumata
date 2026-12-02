@@ -1,5 +1,7 @@
 {{ define "main" }}
 
+{{ $tag := partial "tag.html" .Data.Term }}
+
 <style>
     .tag-container {
         max-width: 900px;
@@ -43,13 +45,11 @@
 
     .tag-item:hover {
         background: #f0f0f0;
-        border-color: #ccc;
     }
 
     .tag-item-title {
         font-size: 1.3rem;
         font-weight: 600;
-        color: #333;
         text-decoration: none;
     }
 
@@ -67,8 +67,12 @@
 
     <header class="tag-header">
         <h1 class="tag-title">
-            {{ i18n "tag_title" }} "{{ .Title }}"
+            {{ i18n "tag_title" }} "{{ $tag.name }}"
         </h1>
+
+        {{ with $tag.description }}
+        <p class="tag-description">{{ . }}</p>
+        {{ end }}
 
         {{ with .Content }}
         <p class="tag-description">{{ . }}</p>
@@ -94,7 +98,5 @@
         {{ end }}
 
     </section>
-
 </main>
-
 {{ end }}

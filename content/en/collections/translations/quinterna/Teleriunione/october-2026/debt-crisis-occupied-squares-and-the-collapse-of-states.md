@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'Debt Crisis, Occupied Squares and the Collapse of States'
-tags = ['translation', 'quinterna', 'teleriunione', 'october 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-october-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/ottobre-2026/1003-crisi-del-debito-piazze-occupate-e-collasso-degli-stati"
 original_title = "Crisi del debito, piazze occupate e collasso degli Stati"
 original_date = "October 13, 2026"

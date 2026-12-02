@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "The Biggest Waste is the One You Can't See"
-tags = ['translation', 'quinterna', 'teleriunione', 'july 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-july-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/luglio-2026/992-lo-spreco-piu-grande-e-quello-che-non-si-vede"
 original_title = "Lo spreco più grande è quello che non si vede"
 original_date = "July 14, 2026"

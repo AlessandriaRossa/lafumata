@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'The Physics of Social Systems'
-tags = ['translation', 'quinterna', 'teleriunione', 'october 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-october-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/ottobre-2026/1001-fisica-dei-sistemi-sociali"
 original_title = "Fisica dei sistemi sociali"
 original_date = "October 6, 2026"

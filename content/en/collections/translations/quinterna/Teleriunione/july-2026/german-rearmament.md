@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "German Rearmament"
-tags = ['translation', 'quinterna', 'teleriunione', 'july 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-july-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/luglio-2026/993-il-riarmo-tedesco"
 original_title = "Il riarmo tedesco"
 original_date = "July 21, 2026"

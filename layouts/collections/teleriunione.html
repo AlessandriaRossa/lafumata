@@ -1,0 +1,106 @@
+{{ define "main" }}
+
+<style>
+
+.collection-container {
+  max-width: 700px;
+  margin: 90px auto 40px auto;
+  padding: 0 20px;
+  font-family: system-ui, Arial, sans-serif;
+  text-align: center;
+}
+
+.collection-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.collection-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.collection-card {
+  display: block;
+  width: 100%;
+  padding: 22px 30px;
+  border: 2px solid #9b3c3c;
+  text-decoration: none;
+  background: #fff;
+  transition: background 0.15s ease;
+}
+
+.collection-card:hover {
+  background: #fff5f5;
+}
+
+.collection-card-title {
+  font-family: 'Caveat', cursive;
+  font-size: 2rem;
+  display: block;
+}
+
+</style>
+
+{{/* Folder names are "<english-month>-<year>" in every language */}}
+{{ $monthNumbers := dict
+  "january" 1 "february" 2 "march" 3 "april" 4
+  "may" 5 "june" 6 "july" 7 "august" 8
+  "september" 9 "october" 10 "november" 11 "december" 12
+}}
+
+{{ $dated := slice }}
+{{ $other := slice }}
+
+{{ range .Sections }}
+  {{ $page := . }}
+  {{ $key := 0 }}
+  {{ $parts := split (lower (path.Base .Path)) "-" }}
+
+  {{ if eq (len $parts) 2 }}
+    {{ $month := index $monthNumbers (index $parts 0) }}
+    {{ $year := index $parts 1 }}
+    {{ if and $month (findRE `^[0-9]{4}$` $year) }}
+      {{ $key = add (mul (int $year) 100) $month }}
+    {{ end }}
+  {{ end }}
+
+  {{ if $key }}
+    {{ $dated = $dated | append (dict "key" $key "page" $page) }}
+  {{ else }}
+    {{ $other = $other | append $page }}
+  {{ end }}
+{{ end }}
+
+<main class="collection-container">
+
+  <h1 class="collection-title">{{ .Title }}</h1>
+
+  <div class="collection-cards">
+
+    {{/* Only existing months are listed, so gaps need no special handling.
+         Use "desc" instead of "asc" to show the newest first. */}}
+    {{ range sort $dated "key" "asc" }}
+      <a class="collection-card" href="{{ .page.RelPermalink }}">
+        <span class="collection-card-title">{{ .page.Title }}</span>
+      </a>
+    {{ end }}
+
+    {{/* Folders that don't match month-year go last instead of disappearing */}}
+    {{ range $other }}
+      <a class="collection-card" href="{{ .RelPermalink }}">
+        <span class="collection-card-title">{{ .Title }}</span>
+      </a>
+    {{ end }}
+
+    {{ if not .Sections }}
+      <p>{{ i18n "noMonths" | default "No content available yet." }}</p>
+    {{ end }}
+
+  </div>
+
+</main>
+{{ end }}

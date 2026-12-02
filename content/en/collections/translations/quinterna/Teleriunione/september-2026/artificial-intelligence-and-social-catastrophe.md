@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'Artificial Intelligence and Social Catastrophe'
-tags = ['translation', 'quinterna', 'teleriunione', 'september 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-september-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/settembre-2026/997-intelligenza-artificiale-e-catastrofe-sociale"
 original_title = "Intelligenza artificiale e catastrofe sociale"
 original_date = "September 15, 2026"

@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "Japan's Crisis, or the Law of Value's?"
-tags = ['translation', 'quinterna', 'teleriunione', 'february 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-february-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/febbraio-2026/971-crisi-del-giappone-o-della-legge-del-valore"
 original_title = "Crisi del Giappone o della legge del valore?"
 original_date = "February 10, 2026"

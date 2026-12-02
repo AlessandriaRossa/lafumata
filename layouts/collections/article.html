@@ -65,12 +65,43 @@
  
 }
 
+.article-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.article-tags a {
+  display: block;
+  padding: 4px 12px;
+  border: 1px solid #9b3c3c;
+  color: #9b3c3c;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.article-tags a:hover {
+  background: #fff5f5;
+}
+
 </style>
 
 <main class="article-container">
 
   <header class="article-header">
     <h1 class="article-title">{{ .Title }}</h1>
+
+    {{ with .GetTerms "tags" }}
+    <ul class="article-tags">
+      {{ range . }}
+        {{ $tag := partial "tag.html" .Data.Term }}
+        <li><a href="{{ .RelPermalink }}">{{ $tag.name }}</a></li>
+      {{ end }}
+    </ul>
+    {{ end }}
   </header>
 
   <section class="article-items">
@@ -84,10 +115,8 @@
         </a>
 
         <p class="article-summary">
-          {{ if .Summary }}
-            {{ .Summary }}
-          {{ end }}
-        </p>
+              {{ if .Summary }}{{ .Summary }}{{ end }}
+          </p>
 
       </article>
     {{ end }}

@@ -104,32 +104,13 @@
             <a class="list-item-title" href="{{ .RelPermalink }}">
               {{ .Title }}
             </a>
-
-            {{ with .Date }}
-              <div class="list-meta"><time>{{ .Format "January 2, 2006" }}</time></div>
-            {{ end }}
-
             <p class="list-summary">
               {{ if .Summary }}{{ .Summary }}{{ end }}
             </p>
-
-            {{ with .Params.tags }}
-              <div class="list-tags">
-                {{ range . }}
-                  {{ $tagPage := $.Site.GetPage (printf "/tags/%s" (. | urlize)) }}
-                  {{ if $tagPage }}
-                    <a href="{{ $tagPage.RelPermalink }}">{{ . }}</a>
-                  {{ else }}
-                    <span>{{ . }}</span>
-                  {{ end }}
-                {{ end }}
-              </div>
-            {{ end }}
           </article>
         {{ end }}
       </div>
     {{ end }}
   </section>
 </main>
-
 {{ end }}

@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'A Programme: the Environment'
-tags = ['translation', 'miscellaneous', 'amadeo bordiga', 'avanguardia', 'environment']
+tags = ['id-translation', 'id-miscellaneous', 'id-amadeo-bordiga']
 original_report = "https://www.quinterna.org/archivio/1911_1920/programma_ambiente.htm"
 original_title = "Un programma: l'ambiente"
 featured = true

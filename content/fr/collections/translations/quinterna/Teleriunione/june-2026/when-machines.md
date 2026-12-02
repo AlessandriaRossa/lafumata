@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "Quand les machines se construisent elles-mêmes"
-tags = ['translation', 'quinterna', 'teleriunione', 'june 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-june-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/giugno-2026/989-quando-le-macchine-costruiscono-se-stesse"
 original_title = "Quando le macchine costruiscono sé stesse"
 original_date = "29 juin 2026"

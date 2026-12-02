@@ -1,7 +1,7 @@
 +++
 draft = false
 title = '1 May and the Uchronic Variable'
-tags = ['translation', 'quinterna', 'teleriunione', 'may 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-may-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/maggio-2026/982-il-primo-maggio-e-la-variabile-ucronica"
 original_title = "Il Primo Maggio e la variabile ucronica"
 original_date = "May 5, 2026"

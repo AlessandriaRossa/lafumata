@@ -91,15 +91,11 @@
         <time>{{ .Format "January 2, 2006" }}</time>
         {{ end }}
         
-      {{ with .Params.tags }}
+      {{ with .GetTerms "tags" }}
         <div class="article-tags">
           {{ range . }}
-            {{ $tagPage := $.Site.GetPage (printf "/tags/%s" (. | urlize)) }}
-            {{ if $tagPage }}
-              <a href="{{ $tagPage.RelPermalink }}" class="article-tag">{{ . }}</a>
-            {{ else }}
-              <span class="article-tag">{{ . }}</span>
-            {{ end }}
+            {{ $tag := partial "tag.html" .Data.Term }}
+            <a href="{{ .RelPermalink }}" class="article-tag">{{ $tag.name }}</a>
           {{ end }}
         </div>
       {{ end }}

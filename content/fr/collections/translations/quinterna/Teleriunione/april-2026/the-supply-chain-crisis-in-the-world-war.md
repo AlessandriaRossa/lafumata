@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "La crise de la chaîne d'approvisionnement dans la Guerre Mondiale"
-tags = ['translation', 'quinterna', 'teleriunione', 'february 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-april-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/aprile-2026/979-la-crisi-delle-catene-logistiche-nella-guerra-mondiale"
 original_title = "La crisi delle catene logistiche nella guerra mondiale"
 original_date = "10 avril 2026"

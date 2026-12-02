@@ -1,7 +1,7 @@
 +++
 draft = false
 title = '"The Planet Is in Uncharted Waters"'
-tags = ['translation', 'quinterna', 'teleriunione', 'september 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-september-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/settembre-2026/996-il-pianeta-si-trova-in-acque-inesplorate"
 original_title = '"Il pianeta si trova in acque inesplorate"'
 original_date = "September 8, 2026"

@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "Vers le Grand Embouteillage"
-tags = ['translation', 'quinterna', 'teleriunione', 'february 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-april-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/aprile-2026/981-verso-il-grande-ingorgo"
 original_title = "Verso il grande ingorgo"
 original_date = "28 avril 2026"

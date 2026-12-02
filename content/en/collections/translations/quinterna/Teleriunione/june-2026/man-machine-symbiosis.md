@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "Symbiotic Relationship between Man and Machine in the Age of AI"
-tags = ['translation', 'quinterna', 'teleriunione', 'june 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-june-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/giugno-2026/987-rapporto-simbiotico-uomo-macchina-al-tempo-dell-ia"
 original_title = "Rapporto simbiotico uomo-macchina al tempo dell'IA"
 original_date = "June 16, 2026"

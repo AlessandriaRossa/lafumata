@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "Une révolution au nom de l'humanité"
-tags = ['translation', 'quinterna', 'teleriunione', 'may 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-may-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/maggio-2026/983-rivoluzione-a-titolo-umano"
 original_title = "Rivoluzione a titolo umano"
 original_date = "12 mai 2026"
