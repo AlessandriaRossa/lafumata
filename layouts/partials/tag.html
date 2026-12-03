@@ -1,6 +1,6 @@
 {{/* Input: tag id. Returns the name and description in the current language */}}
 {{ $id := lower . }}
-{{ $lang := site.Language.Name }}
+{{ $lang := site.Language.LanguageName }}
 {{ $name := .  }}
 {{ $description := "" }}
 
