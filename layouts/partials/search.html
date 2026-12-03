@@ -14,7 +14,7 @@
     "text" (.Plain | htmlUnescape)
   ) }}
 {{ end }}
-{{ $file := $index | jsonify | resources.FromString (printf "search/%s.json" site.Language.Name) }}
+{{ $file := $index | jsonify | resources.FromString (printf "search/%s.json" site.Language.LanguageName) }}
 
 <style>
   .search-dialog {
