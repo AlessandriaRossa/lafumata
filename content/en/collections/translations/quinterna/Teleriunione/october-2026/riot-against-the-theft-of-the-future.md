@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'Riot Against the Theft of the Future'
-tags = ['translation', 'quinterna', 'teleriunione', 'october 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-october-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/ottobre-2026/1005-rivolta-contro-il-furto-del-futuro"
 original_title = "Rivolta contro il furto del futuro "
 original_date = "October 20, 2026"

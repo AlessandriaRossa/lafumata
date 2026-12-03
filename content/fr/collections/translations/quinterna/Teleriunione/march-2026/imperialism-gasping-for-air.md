@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'Impérialisme à bout de souffle'
-tags = ['translation', 'quinterna', 'teleriunione', 'march 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-march-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/marzo-2026/978-imperialismo-con-l-acqua-alla-gola"
 original_title = "Imperialismo con l'acqua alla gola"
 original_date = "31 mars 2026"

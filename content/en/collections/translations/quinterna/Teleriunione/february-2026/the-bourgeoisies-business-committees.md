@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "The Bourgeoisie’s Business Committees"
-tags = ['translation', 'quinterna', 'teleriunione', 'february 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-february-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/febbraio-2026/973-comitati-d-affari-della-borghesia"
 original_title = "Comitati d'affari della borghesia"
 original_date = "February 24, 2026"

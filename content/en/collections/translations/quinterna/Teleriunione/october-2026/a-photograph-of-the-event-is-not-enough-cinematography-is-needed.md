@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'A Photograph of the Event Is Not Enough, Cinematography Is Needed'
-tags = ['translation', 'quinterna', 'teleriunione', 'october 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-october-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/ottobre-2026/1006-non-basta-la-fotografia-dell-evento-serve-la-cinematografia"
 original_title = "Non basta la fotografia dell'evento, serve la cinematografia "
 original_date = "October 27, 2026"

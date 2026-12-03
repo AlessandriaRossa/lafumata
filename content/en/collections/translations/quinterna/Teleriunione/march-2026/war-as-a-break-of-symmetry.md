@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'War as a Break of Symmetry'
-tags = ['translation', 'quinterna', 'teleriunione', 'march 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-march-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/marzo-2026/976-la-guerra-come-rottura-di-simmetria"
 original_title = "La guerra come rottura di simmetria"
 original_date = "March 17, 2026"

@@ -1,0 +1,53 @@
+- id: id-translation
+  en: Translation
+  ro: Traduceri
+ 
+- id: id-quinterna
+  en: Quinterna
+ 
+- id: id-teleriunione
+  en: Teleriunione
+
+- id: id-miscellaneous
+  en: Miscellaneous
+  ro: Diverse
+
+- id: id-amadeo-bordiga
+  en: Amadeo-Bordiga
+  fr: Amadeo-Bordiga
+  ro: Amadeo-Bordiga
+
+- id: 'id-interviews'
+  en: Interviews
+
+# MONTHS 2026
+
+- id: id-february-2026
+  en: February-2026
+  fr: Février-2026
+
+- id: id-march-2026
+  en: March-2026
+  fr: Mars-2026
+  ru: Март-2026
+
+- id: id-april-2026
+  en: April-2026
+  fr: Avril-2026
+
+- id: id-may-2026
+  en: May-2026
+  fr: Mai-2026
+
+- id: id-june-2026
+  en: June-2026
+  fr: Juin-2026
+
+- id: id-july-2026
+  en: July-2026
+
+- id: id-september-2026
+  en: September-2026
+
+- id: id-october-2026
+  en: October-2026

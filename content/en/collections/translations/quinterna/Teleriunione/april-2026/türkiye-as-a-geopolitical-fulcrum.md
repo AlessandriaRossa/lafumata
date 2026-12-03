@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'Türkiye as a Geopolitical Fulcrum'
-tags = ['translation', 'quinterna', 'teleriunione', 'april 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-april-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/aprile-2026/980-la-turchia-come-fulcro-geopolitico"
 original_title = "La Turchia come fulcro geopolitico"
 original_date = "April 21, 2026"

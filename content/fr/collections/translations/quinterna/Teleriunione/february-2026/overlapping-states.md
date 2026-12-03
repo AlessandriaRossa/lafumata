@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'États enchevêtrés'
-tags = ['translation', 'quinterna', 'teleriunione', 'february 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-february-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/febbraio-2026/970-sovrapposizioni-di-stati"
 original_title = "Sovrapposizioni di stati"
 original_date = "3 février 2026"

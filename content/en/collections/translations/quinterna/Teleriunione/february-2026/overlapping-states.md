@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'Overlapping States'
-tags = ['translation', 'quinterna', 'teleriunione', 'february 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-february-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/febbraio-2026/970-sovrapposizioni-di-stati"
 original_title = "Sovrapposizioni di stati"
 original_date = "February 3, 2026"

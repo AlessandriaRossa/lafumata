@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'Towards the Great Gridlock'
-tags = ['translation', 'quinterna', 'teleriunione', 'april 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-april-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/aprile-2026/981-verso-il-grande-ingorgo"
 original_title = "Verso il grande ingorgo"
 original_date = "April 28, 2026"

@@ -1,0 +1,196 @@
+{{/* Search index for the current language, generated at build time */}}
+{{ $index := slice }}
+{{ range site.RegularPages }}
+  {{ $tags := slice }}
+  {{ range .GetTerms "tags" }}
+    {{ $tag := partial "tag.html" .Data.Term }}
+    {{ $tags = $tags | append $tag.name }}
+  {{ end }}
+  {{ $index = $index | append (dict
+    "title" .Title
+    "url" .RelPermalink
+    "tags" $tags
+    "summary" (.Summary | plainify | htmlUnescape | truncate 200 | htmlUnescape)
+    "text" (.Plain | htmlUnescape)
+  ) }}
+{{ end }}
+{{ $file := $index | jsonify | resources.FromString (printf "search/%s.json" site.Language.Name) }}
+
+<style>
+  .search-dialog {
+    width: min(800px, calc(100% - 32px));
+    max-height: calc(100vh - 120px);
+    box-sizing: border-box;
+    margin: 90px auto auto auto;
+    padding: 0;
+    border: 2px solid #9b3c3c;
+    background: #fff;
+  }
+
+  .search-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+  }
+
+  .search-panel {
+    padding: 20px;
+  }
+
+  .search-bar {
+    display: flex;
+    gap: 10px;
+  }
+
+  .search-bar input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 12px;
+    font: inherit;
+    font-size: 1.2rem;
+    border: 2px solid #9b3c3c;
+    border-radius: 0;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .search-bar input:focus {
+    outline: 2px solid #9b3c3c;
+    outline-offset: 0;
+  }
+
+  .search-bar input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+  }
+
+  .search-bar button {
+    padding: 0 14px;
+    font: inherit;
+    font-size: 1.2rem;
+    border: 2px solid #9b3c3c;
+    background: #fff;
+    cursor: pointer;
+  }
+
+  .search-result {
+    margin-top: 16px;
+    padding: 14px 18px;
+    border: 2px solid #9b3c3c;
+  }
+
+  .search-result a {
+    font-size: 1.3rem;
+    text-decoration: none;
+  }
+
+  .search-result a:hover {
+    text-decoration: underline;
+  }
+
+  .search-result p {
+    margin: 6px 0 0;
+  }
+</style>
+
+<dialog class="search-dialog" id="search-dialog"
+  data-index="{{ $file.RelPermalink }}"
+  data-empty="{{ i18n "search_no_results" | default "No results" }}"
+  data-error="{{ i18n "search_error" | default "Search is unavailable" }}">
+  <div class="search-panel">
+    <div class="search-bar">
+      <input type="search" id="search-input" autocomplete="off"
+        placeholder="{{ i18n "search" | default "Search" }}"
+        aria-label="{{ i18n "search" | default "Search" }}">
+      <button type="button" id="search-close" aria-label="{{ i18n "close" | default "Close" }}">✕</button>
+    </div>
+    <p id="search-status" role="status"></p>
+    <div id="search-results"></div>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  const dialog = document.getElementById('search-dialog');
+  const input = document.getElementById('search-input');
+  const status = document.getElementById('search-status');
+  const results = document.getElementById('search-results');
+  let index = null;
+
+  // Ignore case, accents and apostrophe style, so "perche" finds "perché"
+  const normalize = s => s.normalize('NFD').replace(/\p{Diacritic}/gu, '')
+    .replace(/[\u2018\u2019]/g, "'").toLowerCase();
+
+  // Download the index only when it is first needed
+  function load() {
+    if (!index) {
+      index = fetch(dialog.dataset.index)
+        .then(response => {
+          if (!response.ok) throw new Error(response.status);
+          return response.json();
+        })
+        .then(pages => pages.map(page => ({
+          ...page,
+          inTitle: normalize(page.title),
+          inTags: normalize(page.tags.join(' ')),
+          inText: normalize(page.text)
+        })))
+        .catch(error => { index = null; throw error; });
+    }
+    return index;
+  }
+
+  function element(name, text) {
+    const node = document.createElement(name);
+    node.textContent = text;
+    return node;
+  }
+
+  async function search() {
+    const query = input.value;
+    const words = normalize(query).split(/\s+/).filter(Boolean);
+    let pages = [];
+
+    if (words.length) {
+      try {
+        pages = await load();
+      } catch (error) {
+        results.replaceChildren();
+        status.textContent = dialog.dataset.error;
+        return;
+      }
+    }
+    if (query !== input.value) return;
+
+    // Every word must match; title matches count most, then tags, then text
+    const matches = pages.map(page => {
+      let score = 0;
+      for (const word of words) {
+        const points = page.inTitle.includes(word) ? 100
+          : page.inTags.includes(word) ? 10
+          : page.inText.includes(word) ? 1 : 0;
+        if (!points) return null;
+        score += points;
+      }
+      return { page, score };
+    }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 30);
+
+    status.textContent = words.length && !matches.length ? dialog.dataset.empty : '';
+    results.replaceChildren(...matches.map(({ page }) => {
+      const item = element('article', '');
+      item.className = 'search-result';
+      const link = element('a', page.title);
+      link.href = page.url;
+      item.append(link, element('p', page.summary));
+      return item;
+    }));
+  }
+
+  document.getElementById('search-open').addEventListener('click', () => {
+    dialog.showModal();
+    input.focus();
+    load().catch(() => {});
+  });
+  document.getElementById('search-close').addEventListener('click', () => dialog.close());
+  // A click on the dark background closes the search
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  input.addEventListener('input', search);
+})();
+</script>

@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'Je demande plus de respect pour Amadeo'
-tags = ['translation', 'miscellaneous', 'amadeo bordiga']
+tags = ['id-translation', 'id-miscellaneous', 'id-amadeo-bordiga', 'id-interviews']
 original_report = "https://www.avantibarbari.com/news.php?sez_id=3&news_id=50"
 original_title = "Bruno Miserendino, Chiedo più rispetto per Amadeo (L'Unità , 24 luglio 1990)"
 +++

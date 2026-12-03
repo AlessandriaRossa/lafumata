@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'Bourgeois Apocalypticism'
-tags = ['translation', 'quinterna', 'teleriunione', 'may 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-may-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/maggio-2026/985-apocalitticismo-borghese"
 original_title = "Apocalitticismo borghese"
 original_date = "May 19, 2026"

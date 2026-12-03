@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "Fall of the Rate of Profit and the Dissolution of Capitalism"
-tags = ['translation', 'quinterna', 'teleriunione', 'june 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-june-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/giugno-2026/990-caduta-del-saggio-di-profitto-e-dissoluzione-del-capitalismo"
 original_title = "Caduta del saggio di profitto e dissoluzione del capitalismo"
 original_date = "July 5, 2026"

@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "A Specter is Haunting the World"
-tags = ['translation', 'quinterna', 'teleriunione', 'july 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-july-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/luglio-2026/991-uno-spettro-si-aggira-per-il-mondo"
 original_title = "Uno spettro si aggira per il mondo"
 original_date = "July 7, 2026"

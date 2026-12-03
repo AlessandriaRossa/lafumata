@@ -49,6 +49,20 @@
     color: white;
   }
 
+  .search-button {
+    padding: 0;
+    border: none;
+    background: none;
+    color: #ddd;
+    font: inherit;
+    font-size: 30px;
+    cursor: pointer;
+  }
+
+  .search-button:hover {
+    color: white;
+  }
+
   .lang-menu {
     display: flex;
     gap: 10px;
@@ -142,9 +156,11 @@
   <div class="nav-group">
 
     <nav class="nav-links">
+      <a href="{{ "tags/" | relLangURL }}">{{ i18n "tags" }}</a>
       <a href="{{ "collections/" | relLangURL }}">{{ i18n "collections" }}</a>
       <a href="{{ "resources/" | relLangURL }}">{{ i18n "resources" }}</a>
       <a href="{{ relref . "contact.md" }}">{{ i18n "contact" }}</a>
+      <button type="button" class="search-button" id="search-open">{{ i18n "search" | default "Search" }}</button>
     </nav>
 
     <nav class="lang-dropdown">
@@ -157,8 +173,7 @@
         {{ end }}
       </ul>
     </nav>
-
-
-
   </div>
 </header>
+
+{{ partialCached "search.html" . site.Language.Name }}

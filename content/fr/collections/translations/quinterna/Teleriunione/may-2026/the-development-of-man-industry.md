@@ -1,7 +1,7 @@
 +++
 draft = false
 title = "Le développement de l'homme-industrie"
-tags = ['translation', 'quinterna', 'teleriunione', 'may 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-may-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/maggio-2026/986-sviluppo-dell-uomo-industria"
 original_title = "Sviluppo dell'uomo-industria"
 original_date = "26 mai 2026"

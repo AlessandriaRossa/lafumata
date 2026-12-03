@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'The New Era of Uprisings'
-tags = ['translation', 'quinterna', 'teleriunione', 'september 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-september-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/settembre-2026/1000-la-nuova-epoca-delle-rivolte"
 original_title = "L'intelligenza agentica nella transizione di fase"
 original_date = "September 29, 2026"

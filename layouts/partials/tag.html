@@ -1,0 +1,14 @@
+{{/* Input: tag id. Returns the name and description in the current language */}}
+{{ $id := lower . }}
+{{ $lang := site.Language.Name }}
+{{ $name := .  }}
+{{ $description := "" }}
+
+{{ range where site.Data.tags "id" $id }}
+  {{ $name = index . $lang | default .en | default $id }}
+  {{ with .description }}
+    {{ $description = index . $lang | default .en }}
+  {{ end }}
+{{ end }}
+
+{{ return dict "name" $name "description" $description }}

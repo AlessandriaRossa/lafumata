@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'The Problem of Control'
-tags = ['translation', 'quinterna', 'teleriunione', 'september 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-september-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/settembre-2026/995-il-problema-del-controllo"
 original_title = "Il problema del controllo"
 original_date = "September 1, 2026"
@@ -11,7 +11,7 @@ featureorder = 2
 
 The Tuesday evening online meeting began with the reporting of some news concerning the technologies used in modern wars.
 
-According to the most recent estimates, Ukraine produces about four million drones a year, but in 2026 it aims to nearly [double]https://it.euronews.com/my-europe/2026/07/01/lucraina-annuncia-un-nuovo-meccanismo-per-vendere-armi-ai-paesi-alleati) their production; Russia is proceeding [symmetrically](https://www.analisidifesa.it/2026/01/in-azione-nel-conflitto-in-ucraina-il-nuovo-geran-5-russo/), in turn increasing its own production rates. If Kyïv maintains an advantage in long-range drone attacks, it is nevertheless running out of interceptor missiles, and in some cases the interception rate of Russian ballistic missiles has fallen to nearly zero.
+According to the most recent estimates, Ukraine produces about four million drones a year, but in 2026 it aims to nearly [double](https://it.euronews.com/my-europe/2026/07/01/lucraina-annuncia-un-nuovo-meccanismo-per-vendere-armi-ai-paesi-alleati) their production; Russia is proceeding [symmetrically](https://www.analisidifesa.it/2026/01/in-azione-nel-conflitto-in-ucraina-il-nuovo-geran-5-russo/), in turn increasing its own production rates. If Kyïv maintains an advantage in long-range drone attacks, it is nevertheless running out of interceptor missiles, and in some cases the interception rate of Russian ballistic missiles has fallen to nearly zero.
 
 For years, Iran and [Türkiye](https://www.ilsole24ore.com/art/la-guerra-sudan-arriva-ciad-e-accende-dibattito-ruolo-turchia-AJBOOfw) have also been producing drones on an industrial scale, positioning themselves as suppliers on the market: these are vectors of various types and natures, increasingly difficult to intercept. In recent years, with the advent of autonomous sensors and actuators, unmanned aircraft, and hypersonic missiles, the way war is waged is changing. As in the factory, humans have become appendages of machines.
 

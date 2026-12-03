@@ -1,7 +1,7 @@
 +++
 draft = false
 title = 'No "Exit Strategy" by Remaining Inside Capitalism'
-tags = ['translation', 'quinterna', 'teleriunione', 'march 2026']
+tags = ['id-translation', 'id-quinterna', 'id-teleriunione', 'id-march-2026']
 original_report = "https://www.quinternalab.org/teleriunioni/2026/marzo-2026/975-nessuna-exit-strategy-rimanendo-all-interno-del-capitalismo"
 original_title = "Nessuna exit strategy rimanendo all'interno del capitalismo"
 original_date = "March 10, 2026"
