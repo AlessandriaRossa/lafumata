@@ -1,6 +1,6 @@
 ---
 title: "Tags"
-description: "Browse posts by topic"
+description: "Parcourir les posts par sujet"
 ---
 
-Select a tag to see related posts.
+Sélectionnez un tag pour voir les posts associés.
