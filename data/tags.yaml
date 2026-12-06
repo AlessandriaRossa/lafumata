@@ -1,5 +1,6 @@
 - id: id-translation
   en: Translation
+  pl: Przekład
   ro: Traduceri
  
 - id: id-quinterna
@@ -10,6 +11,7 @@
 
 - id: id-miscellaneous
   en: Miscellaneous
+  pl: Inne
   ro: Diverse
 
 - id: id-amadeo-bordiga
@@ -22,32 +24,62 @@
 
 # MONTHS 2026
 
+- id: id-january-2026
+  en: January-2026
+  pl: Styczeń-2026
+  ru: Январь-2026
+
 - id: id-february-2026
   en: February-2026
   fr: Février-2026
+  pl: Luty-2026
+  ru: Февраль-2026
 
 - id: id-march-2026
   en: March-2026
   fr: Mars-2026
+  pl: Marzec-2026
   ru: Март-2026
 
 - id: id-april-2026
   en: April-2026
   fr: Avril-2026
+  pl: Kwiecień-2026
+  ru: Апрель-2026
 
 - id: id-may-2026
   en: May-2026
   fr: Mai-2026
+  pl: Maj-2026
+  ru: Май-2026
 
 - id: id-june-2026
   en: June-2026
   fr: Juin-2026
+  pl: Czerwiec-2026
+  ru: Июнь-2026
 
 - id: id-july-2026
   en: July-2026
+  pl: Lipiec-2026
+  ru: Июль-2026
 
 - id: id-september-2026
   en: September-2026
+  pl: Wrzesień-2026
+  ru: Сентябрь-2026
 
 - id: id-october-2026
   en: October-2026
+  pl: Październik-2026
+  ru: Октябрь-2026
+
+- id: id-november-2026
+  en: November-2026
+  pl: Listopad-2026
+  ru: Ноябрь-2026
+
+- id: id-december-2026
+  en: December-2026
+  pl: Grudzień-2026
+  ru: Декабрь-2026
