@@ -1,0 +1,16 @@
+tags: "Tagi"
+collections: "Zbiory"
+resources: "Materiały"
+contact: "Kontakt"
+language: "Język"
+
+search: "Szukaj"
+search_no_results: "Brak wyników"
+search_error: "Wyszukiwanie niedostępne"
+close: "Zamknij"
+
+source: "Źródło"
+og_publication: "Data pierwotnej publikacji"
+tag_not_found: "Brak publikacji pod dobranym tagiem"
+tag_title: "Otagowane publikacje"
+noMonths: "Treść jeszcze niedostępna."

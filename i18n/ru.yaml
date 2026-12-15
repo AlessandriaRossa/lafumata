@@ -1,11 +1,16 @@
 tags: "Теги"
 collections: "Сборники"
-featured: "Избранное"
 resources: "Ресурсы"
 contact: "Связаться с нами"
+language: "Язык"
+
 search: "Поиск"
+search_no_results: "Нет результатов"
+search_error: "Поиск недоступен"
+close: "Закрыть"
+
 source: "Источник"
 og_publication: "Дата публикации оригинала"
 tag_not_found: "Постов с таким тэгом не найдено"
 tag_title: "Посты с тэгами"
-noMonths: ""
+noMonths: "Пока нет доступных материалов"

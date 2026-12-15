@@ -42,6 +42,14 @@ title = 'La Fumata'
     weight = 2
     [languages.ru.params]
       subtitle = 'Русская секция'
+  [languages.pl]
+    languageCode = 'pl-PL'
+    languageDirection = 'ltr'
+    contentDir = 'content/pl'
+    languageName = 'Polski'
+    weight = 2
+    [languages.pl.params]
+      subtitle = 'Polska sekcja'
 [taxonomies]
   tag = "tags"
   category = "categories"

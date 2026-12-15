@@ -1,6 +1,6 @@
 ---
-title: "Tags"
-description: "Browse posts by topic"
+title: "Тэги"
+description: "Найти материал по теме"
 ---
 
-Select a tag to see related posts.
+Выберите тэг, чтобы найти связанные материалы.

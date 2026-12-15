@@ -1,11 +1,16 @@
 tags: "Tags"
 collections: "Collections"
-featured: "À la une"
 resources: "Ressources"
 contact: "Nous contacter"
+language: "Langue"
+
 search: "Rechercher"
+search_no_results: "Aucun résultat"
+search_error: "Recherche indisponible"
+close: "Fermer"
+
 source: "Source"
 og_publication: "Date de publication originale"
 tag_not_found: "Aucun post trouvé pour ce tag"
 tag_title: "Posts taggés"
-noMonths: ""
+noMonths: "Aucun contenu disponible pour l'instant."
