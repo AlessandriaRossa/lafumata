@@ -9,7 +9,7 @@ summary = 'List of theorical text, from beginner to advanced topics'
 # General Overview
 - *[The Principles of Communism](https://www.marxists.org/archive/marx/works/1847/11/prin-com.htm)* - Friedrich Engels
 - *[Manifesto of the Communist Party](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/)* - Karl Marx & Friedrich Engels
-- [The ABC of Communism](https://www.marxists.org/archive/bukharin/works/1920/abc/index.htm) - Nikolaj Bukharin & Evgenij Preobraženskij
+- [The ABC of Communism](https://www.marxists.org/archive/bukharin/works/1920/abc/index.htm) - Nikolai Bukharin & Yevgeni Preobrazhensky
 - [Anti-Dühring](https://www.marxists.org/archive/marx/works/1877/anti-duhring/) - Friedrich Engels
 - [The Fundamentals of Revolutionary Communism](https://www.marxists.org/archive/bordiga/works/1957/fundamentals.htm) - International Communist Party (ICP)
 # Critique of Political Economy
@@ -43,4 +43,4 @@ summary = 'List of theorical text, from beginner to advanced topics'
 - [Ludwig Feuerbach and the End of Classical German Philosophy](https://www.marxists.org/archive/marx/works/1886/ludwig-feuerbach/) - Friedrich Engels
 - [The Holy Family or Critique of Critical Criticism](https://www.marxists.org/archive/marx/works/1845/holy-family/) - Karl Marx & Friedrich Engels
 - [Critique of Hegel’s Philosophy of Right](https://www.marxists.org/archive/marx/works/1843/critique-hpr/index.htm) - Karl Marx
-- [Science of Logic](https://www.marxists.org/reference/archive/hegel/works/hl/hlconten.htm) - Georg W.F Hegel
+- [Science of Logic](https://www.marxists.org/reference/archive/hegel/works/hl/hlconten.htm) - Georg W.F. Hegel
