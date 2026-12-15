@@ -13,7 +13,20 @@
   font-size: 2.4rem;
   margin: 0 0 5px;
   line-height: 1.2;
- 
+}
+.article-meta {
+  font-size: 0.95rem;
+}
+.article-divider {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  margin: 25px 0;
+}
+
+/* Article body */
+.article-content {
+  font-size: 1.18rem;
+  line-height: 1.7;
 }
 .article-content strong {
   font-weight: bold;
@@ -22,30 +35,42 @@
   font-weight: bold;
   font-size: 30px;
 }
-.article-meta {
- 
-  font-size: 0.95rem;
-}
-
-.article-divider {
-  border: none;
-  border-bottom: 1px solid #ccc;
-  margin: 25px 0;
-}
-.article-content {
-  font-size: 1.18rem;
-  line-height: 1.7;
- 
-}
 .article-content img {
   max-width: 100%;
   height: auto;
   border-radius: 6px;
   margin: 20px 0;
 }
+
+/* Paragraph indent, no vertical gap */
 .article-content p {
-  margin: 18px 0;
+  text-indent: 1.5em;
+  margin: 1.2em;
+  text-align: justify !important;
+  hyphens: auto;
 }
+
+/* No indent inside quotes and lists */
+.article-content blockquote p,
+.article-content li p {
+  text-indent: 0;
+}
+
+/* No indent on the first paragraph after a heading */
+.article-content h2 + p,
+.article-content h3 + p {
+  text-indent: 0;
+}
+
+/* Footnote numbers no longer stretch their line */
+.article-content sup {
+  line-height: 0;
+  vertical-align: baseline;
+  position: relative;
+  top: -0.5em;
+}
+
+/* Tags */
 .article-tags {
   margin-top: 6px;
   display: flex;
