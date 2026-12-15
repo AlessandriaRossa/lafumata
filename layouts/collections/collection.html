@@ -13,7 +13,6 @@
 .collection-title {
   font-size: 2rem;
   font-weight: 700;
- 
   margin-bottom: 40px;
 }
 
@@ -35,14 +34,18 @@
 }
 
 .collection-card:hover {
-  background: #fff5f5;
+  background: #f0f0f0;
+  border-color: #ccc;
 }
 
 .collection-card-title {
-  font-family: 'Caveat', cursive;
   font-size: 2rem;
- 
-  display: block;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.collection-card-title:hover {
+  text-decoration: underline;
 }
 
 </style>
@@ -53,12 +56,16 @@
 
   <div class="collection-cards">
 
-	  {{ range .Sections }}
-	  <a class="collection-card" href="{{ .RelPermalink }}">
-		<span class="collection-card-title">{{ .Title }}</span>
-	  </a>
-	{{ end }}
+    {{ range .Sections }}
+    <article class="collection-card">
+      <a class="collection-card-title" href="{{ .RelPermalink }}">
+        {{ .Title }}
+      </a>
+    </article>
+    {{ end }}
+
   </div>
 
 </main>
+
 {{ end }}
