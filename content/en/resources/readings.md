@@ -9,7 +9,7 @@ summary = 'List of theorical text, from beginner to advanced topics'
 # General Overview
 - *[The Principles of Communism](https://www.marxists.org/archive/marx/works/1847/11/prin-com.htm)* - Friedrich Engels
 - *[Manifesto of the Communist Party](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/)* - Karl Marx & Friedrich Engels
-- [The ABC of Communism](https://www.marxists.org/archive/bukharin/works/1920/abc/index.htm) - Nikolai Bukharin & Yevgeni Preobrazhensky
+- [The ABC of Communism](https://www.marxists.org/archive/bukharin/works/1920/abc/index.htm) - Nikolaj Buxarin & Jevgenij Preobraƶenskij
 - [Anti-Dühring](https://www.marxists.org/archive/marx/works/1877/anti-duhring/) - Friedrich Engels
 - [The Fundamentals of Revolutionary Communism](https://www.marxists.org/archive/bordiga/works/1957/fundamentals.htm) - International Communist Party (ICP)
 # Critique of Political Economy
